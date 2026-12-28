@@ -18,6 +18,7 @@ Skills for daily code work.
 - **[setup-matt-pocock-skills](./setup-matt-pocock-skills/SKILL.md)** — Scaffold the per-repo config (issue tracker, triage label vocabulary, domain doc layout) that the other engineering skills consume.
 - **[setup-foundry-claude](./setup-foundry-claude/SKILL.md)** — PowerShell/bash wrapper running Claude Code against Azure AI Foundry: scopes provider env vars to a single run instead of the whole shell, pins the model aliases to current models, adds a ccstatusline badge when an override endpoint is active, and optionally fronts the resource with a LiteLLM proxy so GPT-class deployments work inside the same Claude Code session.
 - **[tdd](./tdd/SKILL.md)** — Test-driven development with a red-green-refactor loop. Builds features or fixes bugs one vertical slice at a time.
+- **[test-necessity](./test-necessity/SKILL.md)** — Find the few guarantees that existing tests do not protect, close each gap with one general test, and prove it by breaking the code. Thins out suites that have grown too large. Claude Opus and GPT Astra challenge each other.
 - **[to-issues](./to-issues/SKILL.md)** — Break any plan, spec, or PRD into independently-grabbable GitHub issues using vertical slices.
 - **[to-prd](./to-prd/SKILL.md)** — Turn the current conversation context into a PRD and submit it as a GitHub issue.
 - **[zoom-out](./zoom-out/SKILL.md)** — Tell the agent to zoom out and give broader context or a higher-level perspective on an unfamiliar section of code.

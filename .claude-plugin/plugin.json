@@ -35,6 +35,7 @@
     "./skills/engineering/setup-foundry-claude",
     "./skills/engineering/setup-matt-pocock-skills",
     "./skills/engineering/tdd",
+    "./skills/engineering/test-necessity",
     "./skills/engineering/to-issues",
     "./skills/engineering/to-prd",
     "./skills/engineering/triage",
