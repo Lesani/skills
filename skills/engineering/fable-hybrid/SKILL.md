@@ -5,8 +5,8 @@ description: Fable with a second model family - the Claude main session designs,
 
 # Fable-hybrid
 
-Claude designs, plans and implements, as in `fable`. GPT Sol (`gpt-6.1-sol`,
-or the latest Sol) does two things:
+Claude designs, plans and implements, as in `fable`. GPT Sol
+(always the newest version) does two things:
 
 - **Review.** Sol reviews each fine plan before implementation and each
   slice diff before the next slice starts. A reviewer from another model
